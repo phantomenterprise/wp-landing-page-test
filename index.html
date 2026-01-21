@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>VitaPulse — Daily Heart & Energy Support</title>
+    <title>JurisLead Pro — Law Firm Lead Generation</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -13,12 +13,13 @@
     <style>
       :root {
         color-scheme: light;
-        --navy: #0b1f3a;
-        --teal: #0f8b8d;
-        --mint: #d7f3e3;
-        --sun: #f9b24b;
-        --slate: #4a5568;
-        --mist: #f4f7fb;
+        --navy: #0a1b2b;
+        --ink: #111827;
+        --blue: #1f4fff;
+        --sky: #e8f1ff;
+        --gold: #f5b23e;
+        --slate: #4b5563;
+        --mist: #f6f8fb;
       }
 
       * {
@@ -29,17 +30,14 @@
         margin: 0;
         font-family: "Manrope", system-ui, -apple-system, sans-serif;
         background: var(--mist);
-        color: var(--navy);
+        color: var(--ink);
         line-height: 1.6;
       }
 
       header {
-        background: linear-gradient(120deg, rgba(15, 139, 141, 0.95), rgba(11, 31, 58, 0.95)),
-          url("https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1600&q=80")
-            center/cover;
+        background: linear-gradient(120deg, rgba(10, 27, 43, 0.92), rgba(31, 79, 255, 0.85));
         color: #fff;
-        padding: 48px 24px 88px;
-        position: relative;
+        padding: 48px 24px 96px;
       }
 
       .container {
@@ -52,6 +50,7 @@
         align-items: center;
         justify-content: space-between;
         gap: 24px;
+        flex-wrap: wrap;
       }
 
       .logo {
@@ -76,6 +75,7 @@
         grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
         gap: 40px;
         margin-top: 48px;
+        align-items: center;
       }
 
       .hero h1 {
@@ -86,7 +86,7 @@
 
       .hero p {
         font-size: 1.05rem;
-        color: rgba(255, 255, 255, 0.9);
+        color: rgba(255, 255, 255, 0.92);
       }
 
       .cta-row {
@@ -97,8 +97,8 @@
       }
 
       .btn {
-        background: var(--sun);
-        color: #1c1202;
+        background: var(--gold);
+        color: #1f1300;
         font-weight: 700;
         border-radius: 999px;
         padding: 14px 26px;
@@ -118,8 +118,8 @@
         background: #fff;
         border-radius: 24px;
         padding: 28px;
-        box-shadow: 0 24px 60px rgba(11, 31, 58, 0.25);
-        color: var(--navy);
+        box-shadow: 0 24px 60px rgba(10, 27, 43, 0.25);
+        color: var(--ink);
       }
 
       .hero-card h3 {
@@ -132,7 +132,7 @@
         gap: 16px;
         margin-top: 20px;
         font-size: 0.9rem;
-        color: var(--slate);
+        color: rgba(255, 255, 255, 0.9);
       }
 
       section {
@@ -157,8 +157,8 @@
       }
 
       .pill-tag {
-        background: var(--mint);
-        color: var(--teal);
+        background: var(--sky);
+        color: var(--blue);
         border-radius: 999px;
         padding: 4px 14px;
         font-weight: 700;
@@ -180,20 +180,8 @@
         padding: 18px;
       }
 
-      .ingredients {
-        background: #fff;
-        border-radius: 24px;
-        padding: 28px;
-        display: grid;
-        gap: 20px;
-      }
-
-      .ingredients li {
-        margin-bottom: 12px;
-      }
-
       .highlight {
-        background: var(--mint);
+        background: var(--sky);
         border-radius: 20px;
         padding: 24px;
       }
@@ -205,18 +193,6 @@
         display: flex;
         flex-direction: column;
         gap: 12px;
-      }
-
-      .footer {
-        background: var(--navy);
-        color: #fff;
-        padding: 56px 24px;
-      }
-
-      .footer-grid {
-        display: grid;
-        gap: 20px;
-        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
       }
 
       .badge {
@@ -236,16 +212,23 @@
       }
 
       input,
-      select {
-        border-radius: 999px;
+      select,
+      textarea {
+        border-radius: 16px;
         border: 1px solid #d1d5db;
-        padding: 12px 18px;
+        padding: 12px 16px;
         font-size: 0.95rem;
+        font-family: inherit;
+      }
+
+      textarea {
+        min-height: 110px;
+        resize: vertical;
       }
 
       button {
         border: none;
-        background: var(--teal);
+        background: var(--blue);
         color: #fff;
         border-radius: 999px;
         padding: 12px 18px;
@@ -260,6 +243,18 @@
         margin: 24px 0;
       }
 
+      footer {
+        background: var(--navy);
+        color: #fff;
+        padding: 56px 24px;
+      }
+
+      .footer-grid {
+        display: grid;
+        gap: 20px;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      }
+
       @media (max-width: 720px) {
         .top-bar {
           flex-direction: column;
@@ -272,84 +267,86 @@
     <header>
       <div class="container">
         <div class="top-bar">
-          <div class="logo">VitaPulse</div>
-          <div class="pill">⭐ Rated 4.9 by 22,000+ members</div>
-          <div class="pill">Third-party tested · plant-based</div>
+          <div class="logo">JurisLead Pro</div>
+          <div class="pill">🎯 Qualified-intake pipeline</div>
+          <div class="pill">Built for PI, Family, Immigration, & Criminal Defense</div>
         </div>
 
         <div class="hero">
           <div>
-            <h1>High-yield daily support for steady energy & resilient heart health.</h1>
+            <h1>Fill your pipeline with signed cases, not just clicks.</h1>
             <p>
-              VitaPulse blends bioavailable CoQ10, omega-rich algae, and calming botanicals
-              to help you feel energized, focused, and ready for your day. No stimulants.
-              Just clean, sustained support you can feel.
+              We generate and qualify high-intent law firm leads with compliant ads, smart
+              intake workflows, and real-time reporting. Your team focuses on consults while
+              we deliver the volume and quality you need.
             </p>
             <div class="cta-row">
-              <a class="btn" href="#order">Get My First Month</a>
-              <a class="btn secondary" href="#science">See the Science</a>
+              <a class="btn" href="#consult">Book a Growth Call</a>
+              <a class="btn secondary" href="#process">See Our Process</a>
             </div>
             <div class="trust-row">
-              <div>✔️ Manufactured in GMP-certified facilities</div>
-              <div>✔️ Vegan, gluten-free, non-GMO</div>
-              <div>✔️ 60-day happiness guarantee</div>
+              <div>✔️ Exclusive leads by practice area</div>
+              <div>✔️ Live transfer & after-hours coverage</div>
+              <div>✔️ CRM + intake team integration</div>
             </div>
           </div>
           <div class="hero-card">
-            <h3>Today’s launch bundle</h3>
-            <p>Save 35% + free wellness coaching when you start with a 3-month supply.</p>
+            <h3>Lead acceleration snapshot</h3>
+            <p>Recent campaigns across regional firms (30-90 days).</p>
             <div class="stats">
               <div class="stat">
-                <strong>3x</strong>
-                <div>CoQ10 absorption</div>
+                <strong>48%</strong>
+                <div>Consult-to-sign rate lift</div>
               </div>
               <div class="stat">
-                <strong>92%</strong>
-                <div>Report steady energy in 14 days*</div>
+                <strong>3.1x</strong>
+                <div>Case pipeline growth</div>
               </div>
               <div class="stat">
-                <strong>1,200+</strong>
-                <div>Cardiology providers recommend</div>
+                <strong>&lt; 90s</strong>
+                <div>Average lead response time</div>
               </div>
             </div>
             <div class="highlight" style="margin-top: 20px">
-              <strong>Bonus:</strong> Get a personalized heart health plan and weekly
-              check-ins from our registered dietitians.
+              <strong>Bonus:</strong> We build your intake playbook + follow-up sequences to
+              improve signed-case conversion.
             </div>
           </div>
         </div>
       </div>
     </header>
 
-    <section id="science">
+    <section id="process">
       <div class="container">
-        <div class="pill-tag">Why it works</div>
-        <h2>Targeted, high-yield formula for cardiovascular performance.</h2>
+        <div class="pill-tag">How it works</div>
+        <h2>End-to-end lead generation for growing law practices.</h2>
         <p style="color: var(--slate); max-width: 720px">
-          Each daily serving is designed to deliver clinically relevant doses of nutrients
-          that support mitochondrial energy, blood flow, and stress resilience.
+          We blend legal marketing strategy, paid media execution, and intake operations so
+          you capture more cases while staying compliant.
         </p>
         <div class="grid-3" style="margin-top: 24px">
           <div class="card">
-            <span class="pill-tag">Energy</span>
-            <h4>Micro-encapsulated CoQ10</h4>
+            <span class="pill-tag">Attract</span>
+            <h4>Compliance-first demand capture</h4>
             <p>
-              Supports cellular energy production so your heart works efficiently without
-              fatigue.
+              Targeted search + local service ads built around case-type intent, geography,
+              and urgency windows.
             </p>
           </div>
           <div class="card">
-            <span class="pill-tag">Circulation</span>
-            <h4>Algae-derived omega-3s</h4>
+            <span class="pill-tag">Qualify</span>
+            <h4>Live screening & scoring</h4>
             <p>
-              Helps maintain healthy triglycerides and supports flexible, resilient arteries.
+              We verify case fit, conflict, and contactability before handoff to your intake
+              team.
             </p>
           </div>
           <div class="card">
-            <span class="pill-tag">Calm</span>
-            <h4>Adaptogens + magnesium glycinate</h4>
+            <span class="pill-tag">Convert</span>
+            <h4>Intake automation</h4>
             <p>
-              Smooths stress response and promotes relaxed focus without jitters or crash.
+              Scripts, call routing, and CRM syncs ensure no lead slips through and every
+              consult is booked.
             </p>
           </div>
         </div>
@@ -359,40 +356,43 @@
     <section style="background: #fff">
       <div class="container">
         <div class="grid-3">
-          <div class="ingredients">
-            <h3>What’s inside</h3>
+          <div class="card">
+            <h3>Practice areas we scale</h3>
             <ul>
-              <li><strong>Ubiquinol CoQ10</strong> — Active antioxidant form for better uptake.</li>
-              <li><strong>Algae DHA/EPA</strong> — Plant-based omega support.</li>
-              <li><strong>Hawthorn berry</strong> — Traditionally used for circulation.</li>
-              <li><strong>Beetroot extract</strong> — Natural nitric oxide support.</li>
-              <li><strong>Magnesium glycinate</strong> — Gentle, absorbable mineral.</li>
+              <li><strong>Personal Injury</strong> — auto, trucking, slip & fall.</li>
+              <li><strong>Family Law</strong> — custody, divorce, support.</li>
+              <li><strong>Immigration</strong> — visas, adjustment, defense.</li>
+              <li><strong>Criminal Defense</strong> — DUI, misdemeanors, felonies.</li>
+              <li><strong>Employment</strong> — wrongful termination, wage claims.</li>
             </ul>
           </div>
           <div class="card">
-            <h3>How to use</h3>
-            <p>Take 2 capsules with breakfast. Pair with a glass of water.</p>
+            <h3>Built for firm leaders</h3>
+            <p>
+              You get an assigned strategist, weekly reporting, and a transparent media plan
+              so you can forecast staff, revenue, and workload.
+            </p>
             <div class="highlight">
-              <strong>Routine tip:</strong> Keep the bottle next to your coffee mug to never
-              miss a dose.
+              <strong>Guaranteed:</strong> Monthly lead minimums with transparent CPL targets
+              and quality controls.
             </div>
           </div>
           <div class="card">
-            <h3>Built for results</h3>
-            <p>
-              Every batch is third-party tested for purity, potency, and heavy metals to
-              ensure your daily ritual is safe and effective.
-            </p>
+            <h3>What you receive</h3>
             <div class="stats">
               <div class="stat">
-                <strong>0</strong>
-                <div>Added sugar</div>
+                <strong>24/7</strong>
+                <div>Lead capture coverage</div>
               </div>
               <div class="stat">
-                <strong>10k</strong>
-                <div>Lab-tested capsules</div>
+                <strong>100%</strong>
+                <div>Exclusive lead delivery</div>
               </div>
             </div>
+            <p style="margin-top: 16px">
+              We deliver leads via phone, email, and CRM with recordings, notes, and
+              qualification metadata.
+            </p>
           </div>
         </div>
       </div>
@@ -400,122 +400,88 @@
 
     <section>
       <div class="container">
-        <h2>Members feel the difference.</h2>
+        <h2>Trusted by growth-minded law firms.</h2>
         <div class="grid-3" style="margin-top: 24px">
           <div class="testimonial">
-            <strong>“Finally, an energy lift that lasts.”</strong>
+            <strong>“We doubled signed PI cases in 60 days.”</strong>
             <p>
-              “My afternoon crash is gone and my workouts feel easier. VitaPulse is my new
-              morning staple.”
+              “Their intake playbook and live transfers changed the game for our team.”
             </p>
-            <span>— Talia R., Austin</span>
+            <span>— Samantha L., Managing Partner</span>
           </div>
           <div class="testimonial">
-            <strong>“Heart health without the caffeine jitters.”</strong>
+            <strong>“Our attorneys only speak with qualified prospects.”</strong>
             <p>
-              “My cardiologist liked the ingredients and I feel steady focus all day.”
+              “The screening process saves hours each week and lets us focus on litigating.”
             </p>
-            <span>— Marcus J., Seattle</span>
+            <span>— Michael D., Operations Director</span>
           </div>
           <div class="testimonial">
-            <strong>“So much calmer under stress.”</strong>
-            <p>“My HRV improved in two weeks and I sleep deeper.”</p>
-            <span>— Priya S., Chicago</span>
+            <strong>“The reporting is crystal clear.”</strong>
+            <p>“We can finally forecast case flow and staff accordingly.”</p>
+            <span>— Priya S., COO</span>
           </div>
         </div>
       </div>
     </section>
 
-    <section style="background: #f9fbff">
-      <div class="container">
-        <div class="pill-tag">Compare bundles</div>
-        <h2>Choose the plan that fits your goals.</h2>
-        <div class="grid-3" style="margin-top: 24px">
-          <div class="card">
-            <h3>Starter</h3>
-            <p style="color: var(--slate)">30-day reset</p>
-            <h2>$49</h2>
-            <ul>
-              <li>1 bottle (30 servings)</li>
-              <li>Quick-start guide</li>
-              <li>Email support</li>
-            </ul>
-            <a class="btn" href="#order" style="margin-top: 12px">Start here</a>
-          </div>
-          <div class="card" style="border: 2px solid var(--teal)">
-            <span class="pill-tag">Best value</span>
-            <h3>Momentum</h3>
-            <p style="color: var(--slate)">90-day transformation</p>
-            <h2>$99</h2>
-            <ul>
-              <li>3 bottles (90 servings)</li>
-              <li>Free wellness coaching</li>
-              <li>Priority expert Q&A</li>
-            </ul>
-            <a class="btn" href="#order" style="margin-top: 12px">Claim savings</a>
-          </div>
-          <div class="card">
-            <h3>Momentum+</h3>
-            <p style="color: var(--slate)">180-day routine</p>
-            <h2>$179</h2>
-            <ul>
-              <li>6 bottles (180 servings)</li>
-              <li>Personalized nutrition plan</li>
-              <li>VIP shipping</li>
-            </ul>
-            <a class="btn" href="#order" style="margin-top: 12px">Go all in</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="order" style="background: linear-gradient(120deg, #0f172a, #0f8b8d)">
+    <section id="consult" style="background: linear-gradient(120deg, #0a1b2b, #1f4fff)">
       <div class="container" style="color: #fff">
         <div class="grid-3">
           <div>
-            <h2>Start your 60-day reset.</h2>
+            <h2>Get a custom lead plan in 7 days.</h2>
             <p>
-              Join thousands who choose VitaPulse for steady energy, confidence, and heart
-              health support.
+              Tell us your practice area and target region. We’ll return with projected lead
+              volume, cost-per-case targets, and a rollout timeline.
             </p>
-            <div class="badge">🚚 Free 2-day shipping</div>
-            <div class="badge">✅ Cancel anytime</div>
+            <div class="badge">📞 Live transfer availability</div>
+            <div class="badge">🛡️ Compliance & ethics review</div>
           </div>
           <div class="card">
-            <h3>Build your bundle</h3>
+            <h3>Book your growth consult</h3>
             <form class="form">
               <label>
-                Supply
+                Full name
+                <input type="text" placeholder="Jordan Taylor" />
+              </label>
+              <label>
+                Firm name
+                <input type="text" placeholder="Taylor Legal Group" />
+              </label>
+              <label>
+                Practice area
                 <select>
-                  <option>1 Month — $49</option>
-                  <option selected>3 Months — $99 (Save 35%)</option>
-                  <option>6 Months — $179 (Save 45%)</option>
+                  <option>Personal Injury</option>
+                  <option>Family Law</option>
+                  <option>Immigration</option>
+                  <option>Criminal Defense</option>
+                  <option>Employment</option>
+                  <option>Other</option>
                 </select>
               </label>
               <label>
-                Flavor capsule coating
-                <select>
-                  <option>Neutral</option>
-                  <option>Citrus zest</option>
-                  <option>Mint</option>
-                </select>
+                Email
+                <input type="email" placeholder="you@firm.com" />
               </label>
               <label>
-                Email for tracking
-                <input type="email" placeholder="you@email.com" />
+                Region & monthly case goal
+                <textarea placeholder="Dallas-Fort Worth · 25 signed cases/month"></textarea>
               </label>
-              <button type="submit">Reserve My Spot</button>
+              <button type="submit">Request My Plan</button>
             </form>
           </div>
           <div>
-            <h3>What you’ll get</h3>
+            <h3>What happens next</h3>
             <ul>
-              <li>Customized heart health roadmap</li>
-              <li>Weekly nutrition check-ins</li>
-              <li>Priority access to expert Q&A</li>
+              <li>Discovery call with your strategist</li>
+              <li>Lead funnel buildout + tracking setup</li>
+              <li>Launch with live dashboards & alerts</li>
             </ul>
             <div class="divider"></div>
-            <small>*Based on an internal member survey. Results may vary.</small>
+            <small>
+              We do not provide legal advice. Marketing services comply with jurisdictional
+              advertising rules and are reviewed with your compliance team.
+            </small>
           </div>
         </div>
       </div>
@@ -526,63 +492,63 @@
         <div class="grid-3">
           <div class="card">
             <h3>FAQ</h3>
-            <p><strong>When will I feel results?</strong></p>
-            <p>Most members notice steadier energy and focus within two weeks.</p>
-            <p><strong>Is this safe with medications?</strong></p>
-            <p>Always consult your healthcare provider before adding a supplement.</p>
-            <p><strong>Can I cancel anytime?</strong></p>
-            <p>Yes. Pause or cancel in two clicks through your account portal.</p>
+            <p><strong>Do you offer exclusivity?</strong></p>
+            <p>Yes. We deliver exclusive leads by practice area and geography.</p>
+            <p><strong>What CRMs do you integrate with?</strong></p>
+            <p>Clio, Litify, HubSpot, Lawmatics, and custom workflows.</p>
+            <p><strong>How soon can we launch?</strong></p>
+            <p>Most firms launch within 10 business days of onboarding.</p>
           </div>
           <div class="card">
-            <h3>Quality promise</h3>
+            <h3>Performance dashboard</h3>
             <p>
-              Manufactured in the USA in GMP-certified facilities and verified by
-              independent labs for potency and purity.
+              Track inbound calls, conversion rates, spend, and signed-case value in one
+              live view.
             </p>
             <div class="stats">
               <div class="stat">
-                <strong>100%</strong>
-                <div>Transparent labeling</div>
+                <strong>Real-time</strong>
+                <div>Lead status updates</div>
               </div>
               <div class="stat">
-                <strong>60</strong>
-                <div>Day refund window</div>
+                <strong>Weekly</strong>
+                <div>Pipeline review calls</div>
               </div>
             </div>
           </div>
           <div class="card">
-            <h3>Subscribe & save</h3>
+            <h3>Flexible engagement</h3>
             <p>
-              Lock in your price and get delivery every 30, 60, or 90 days. Change or cancel
-              anytime.
+              Month-to-month terms with scalable media budgets so you can increase or pause
+              as case intake demands shift.
             </p>
-            <a class="btn" href="#order">Start subscription</a>
+            <a class="btn" href="#consult">Start my growth plan</a>
           </div>
         </div>
       </div>
     </section>
 
-    <footer class="footer">
+    <footer>
       <div class="container">
         <div class="footer-grid">
           <div>
-            <h3>VitaPulse</h3>
-            <p>High-yield heart health support, built with clinical insight.</p>
+            <h3>JurisLead Pro</h3>
+            <p>Law firm marketing + intake optimization for predictable case flow.</p>
           </div>
           <div>
-            <h4>Support</h4>
-            <p>help@vitapulse.com</p>
-            <p>Mon–Fri: 8am–6pm PT</p>
+            <h4>Contact</h4>
+            <p>hello@jurisleadpro.com</p>
+            <p>Mon–Fri: 8am–6pm CT</p>
           </div>
           <div>
-            <h4>Guarantee</h4>
-            <p>Try risk-free for 60 days. Love it or your money back.</p>
+            <h4>Compliance</h4>
+            <p>Advertising reviewed for ABA and state bar guidelines.</p>
           </div>
         </div>
         <div class="divider"></div>
         <small>
-          These statements have not been evaluated by the Food and Drug Administration.
-          This product is not intended to diagnose, treat, cure, or prevent any disease.
+          Results vary by market, practice area, and intake capacity. JurisLead Pro does not
+          provide legal services or advice.
         </small>
       </div>
     </footer>
